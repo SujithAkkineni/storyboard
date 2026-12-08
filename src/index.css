@@ -1,0 +1,52 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    color-scheme: dark;
+  }
+
+  body {
+    background-color: #0a0a0c;
+    color: #ededf0;
+    font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    overflow-x: hidden;
+  }
+
+  * {
+    scrollbar-width: thin;
+    scrollbar-color: #2b2f3a #111216;
+  }
+
+  *:focus-visible {
+    outline: 2px solid #d4a259;
+    outline-offset: 2px;
+  }
+}
+
+@media print {
+  body {
+    background: #ffffff !important;
+    color: #111111 !important;
+  }
+
+  .no-print {
+    display: none !important;
+  }
+
+  .print-only {
+    display: block !important;
+  }
+
+  .print-table {
+    color: #111111 !important;
+    border-color: #cccccc !important;
+  }
+
+  .print-table th,
+  .print-table td {
+    border-color: #cccccc !important;
+    color: #111111 !important;
+    background: transparent !important;
+  }
+}
+
